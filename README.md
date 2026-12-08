@@ -2,8 +2,10 @@
 
 > A women-led craft collective in Kutch telling the honest story behind embroidery, Ajrakh and handloom — makers first, products second.
 
-**Status:** project spine / README-first. The site is not built yet; this document is the brief.
+**Status:** built — seven static pages, shared `styles.css` + `main.js`, no build step.
 **Repo:** `temp7` · **Demo org:** Kaarigar Collective (fictional) · **Pages:** 7
+
+**Build notes:** the site ships an aubergine / chartreuse / bone / terracotta / verdigris palette instead of the indigo–madder scheme in §8, and four original SVG textile plates (`assets/plate-*.svg`) stand in for the photography shot list in §10. Everything else follows this brief. This remains a design demo: names, prices and statistics are illustrative, forms do not submit, and no data is stored.
 
 ---
 

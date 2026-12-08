@@ -3,54 +3,424 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Temp 7 — Placeholder</title>
-  <meta name="theme-color" content="#FBF6EF">
-  <style>
-    :root{--paper:#FBF6EF;--ink:#2C2420;--muted:#7A6A5E;--terracotta:#D96C4F;--marigold:#E9A23B}
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;display:grid;place-items:center;padding:24px;
-      background:
-        radial-gradient(60vw 60vw at 85% -10%, rgba(233,162,59,.18), transparent 70%),
-        radial-gradient(50vw 50vw at 0% 110%, rgba(217,108,79,.14), transparent 70%),
-        var(--paper);
-      color:var(--ink);
-      font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-    }
-    .card{
-      width:min(560px,100%);text-align:center;padding:56px 36px;
-      background:rgba(255,255,255,.72);backdrop-filter:blur(8px);
-      border:1px solid rgba(44,36,32,.08);border-radius:28px;
-      box-shadow:0 30px 60px -30px rgba(44,36,32,.35);
-    }
-    .badge{
-      display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;
-      font-weight:700;color:var(--terracotta);margin-bottom:20px;
-    }
-    h1{
-      font-family:Georgia,"Times New Roman",serif;font-weight:400;
-      font-size:clamp(40px,9vw,68px);line-height:1;margin:0 0 18px;
-    }
-    h1 em{font-style:italic;color:var(--terracotta)}
-    p{color:var(--muted);font-size:16px;line-height:1.7;margin:0 auto 28px;max-width:40ch}
-    a{
-      display:inline-block;text-decoration:none;font-weight:700;font-size:15px;
-      color:#fff;background:linear-gradient(135deg,var(--terracotta),var(--marigold));
-      padding:14px 26px;border-radius:999px;
-      box-shadow:0 12px 24px -10px rgba(217,108,79,.7);
-      transition:transform .2s ease, box-shadow .2s ease;
-    }
-    a:hover{transform:translateY(-2px);box-shadow:0 18px 30px -12px rgba(217,108,79,.8)}
-    .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--marigold);margin:0 3px}
-  </style>
+  <title>Kaarigar — Made by hand. Owned by the maker.</title>
+  <meta name="description" content="Kaarigar is a women-led craft collective across six villages in Kutch, keeping Kutchi embroidery, Ajrakh block printing and handloom weaving alive — and paying the makers properly. A design demo.">
+  <meta name="theme-color" content="#2b1a2e">
+  <meta property="og:title" content="Kaarigar — Made by hand. Owned by the maker.">
+  <meta property="og:description" content="Eighty-four women. Six villages. Three crafts. One public fair-pay charter.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/plate-soof.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%232b1a2e'/%3E%3Cpath d='M18 14v36M46 14L24 32l22 18' stroke='%23d9e04d' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Archivo:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Kaarigar Collective",
+    "description": "A women-led craft collective working across six villages in Kutch, Gujarat, with 84 artisans in embroidery, Ajrakh block printing and handloom weaving.",
+    "foundingDate": "2017",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Plot 14, Bhujodi Road",
+      "addressLocality": "Bhuj",
+      "addressRegion": "Gujarat",
+      "postalCode": "370020",
+      "addressCountry": "IN"
+    },
+    "email": "studio@kaarigar.example",
+    "url": "https://kaarigar.example"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "New from the Kaarigar studio",
+    "itemListElement": [
+      {
+        "@type": "Product",
+        "name": "Mirror-work cushion",
+        "sku": "KG-014",
+        "description": "Soof embroidered cushion with mirror-work, made by Salmaben Hingorja in Dhaneti. 68 hours.",
+        "brand": {"@type": "Brand", "name": "Kaarigar"},
+        "material": "Cotton, glass mirrors, natural-dyed thread",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "INR",
+          "lowPrice": "2200",
+          "highPrice": "2800",
+          "availability": "https://schema.org/InStock",
+          "seller": {"@type": "Organization", "name": "Kaarigar Collective"}
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Ajrakh stole",
+        "sku": "KG-021",
+        "description": "Hand block-printed Ajrakh stole in natural indigo and madder, made by Raziyaben Khatri in Ajrakhpur.",
+        "brand": {"@type": "Brand", "name": "Kaarigar"},
+        "material": "Cotton, natural dyes",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "INR",
+          "price": "2400",
+          "availability": "https://schema.org/InStock",
+          "seller": {"@type": "Organization", "name": "Kaarigar Collective"}
+        }
+      },
+      {
+        "@type": "Product",
+        "name": "Bhujodi wool stole",
+        "sku": "KG-008",
+        "description": "Handwoven wool stole made by Jamnaben Jat in Bhujodi. 26 hours at the loom.",
+        "brand": {"@type": "Brand", "name": "Kaarigar"},
+        "material": "Wool",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "INR",
+          "price": "3200",
+          "availability": "https://schema.org/InStock",
+          "seller": {"@type": "Organization", "name": "Kaarigar Collective"}
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <main class="card">
-    <span class="badge">Temporary slot <span class="dot"></span> temp7</span>
-    <h1>Temp <em>7</em></h1>
-    <p>This repository is a temporary placeholder. The page is live and ready to be replaced with a real project.</p>
-    <a href="https://choudhary98akash.github.io/temp4/">See the main demo &rarr;</a>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="rail">
+    <div class="wrap rail-in">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">Kaarigar</span>
+        <span class="brand-sub">A women's craft collective · Bhuj, Kutch</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="collective.html">Collective</a>
+        <a href="crafts.html">Crafts</a>
+        <a href="makers.html">Makers</a>
+        <a href="fairpay.html">Fair pay</a>
+        <a href="impact.html">Impact</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="index-btn" type="button" data-index-open aria-keyshortcuts="i" aria-controls="index-panel" aria-expanded="false">
+        Index <span class="index-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="index-panel" id="index-panel" role="dialog" aria-modal="true" aria-labelledby="index-title" aria-hidden="true" inert>
+    <div class="wrap index-in">
+      <div class="index-top">
+        <div class="index-brand" id="index-title">KAARIGAR<span>A women's craft collective · Bhuj, Kutch</span></div>
+        <button class="index-close" type="button" data-index-close>Close ×</button>
+      </div>
+      <nav aria-label="All pages">
+        <ol class="index-list">
+          <li><a href="index.html" aria-current="page"><span class="idx">01</span><span class="name">Home</span><span class="desc">The promise, the makers, the maths.</span></a></li>
+          <li><a href="collective.html"><span class="idx">02</span><span class="name">The Collective</span><span class="desc">Origin, villages, governance.</span></a></li>
+          <li><a href="crafts.html"><span class="idx">03</span><span class="name">Crafts</span><span class="desc">Embroidery, Ajrakh, handloom.</span></a></li>
+          <li><a href="makers.html"><span class="idx">04</span><span class="name">Makers</span><span class="desc">Twelve passports, eighty-four names.</span></a></li>
+          <li><a href="fairpay.html"><span class="idx">05</span><span class="name">Fair Pay</span><span class="desc">Where every rupee goes.</span></a></li>
+          <li><a href="impact.html"><span class="idx">06</span><span class="name">Impact</span><span class="desc">Outcomes, not vibes.</span></a></li>
+          <li><a href="contact.html"><span class="idx">07</span><span class="name">Contact</span><span class="desc">Visit, wholesale, collaborate.</span></a></li>
+        </ol>
+      </nav>
+      <div class="index-foot">
+        <span>Studio open Thu–Sat · 10–5</span>
+        <a href="mailto:studio@kaarigar.example">studio@kaarigar.example</a>
+        <span>Design demo · Kaarigar is fictional</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">A women's craft collective · Bhuj, Kutch</p>
+          <h1>Made by hand.<em>Owned by<br>the maker.</em></h1>
+          <p class="lede">Eighty-four women across six villages in Kutch, keeping embroidery, Ajrakh and handloom alive — and getting paid properly for it.</p>
+          <div class="actions">
+            <a class="btn" href="makers.html">Meet the makers <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="crafts.html">See the crafts</a>
+          </div>
+          <p class="micro">84 artisans · 6 villages · 3 crafts · 100% fair-pay charter</p>
+        </div>
+
+        <div class="hero-art reveal" style="--d:.14s">
+          <figure class="plate">
+            <img src="assets/plate-soof.svg" width="800" height="1000" alt="Soof embroidery plate: mirrored geometric stitch and mirror-work motifs in chartreuse, terracotta and bone on an aubergine ground." fetchpriority="high" decoding="async">
+            <figcaption><span>Plate 01 — Soof, mirror-work</span><span>96 hrs</span></figcaption>
+          </figure>
+          <span class="hero-tag" aria-hidden="true">Bhuj · 23.24° N, 69.66° E</span>
+          <svg class="seal" viewBox="0 0 140 140" aria-hidden="true">
+            <defs>
+              <path id="seal-ring" d="M70,70 m-51,0 a51,51 0 1,1 102,0 a51,51 0 1,1 -102,0"/>
+            </defs>
+            <circle cx="70" cy="70" r="67" fill="#d9e04d" stroke="#2b1a2e" stroke-width="1.5"/>
+            <circle cx="70" cy="70" r="55" fill="none" stroke="#2b1a2e" stroke-width="1" stroke-dasharray="2 5"/>
+            <g class="seal-spin">
+              <text font-family="Spline Sans Mono, monospace" font-size="7.1" letter-spacing="1.4" fill="#2b1a2e">
+                <textPath href="#seal-ring">FAIR PAY CHARTER · KUTCH · EST. 2017 · WOMEN-LED · </textPath>
+              </text>
+            </g>
+            <g fill="none" stroke="#2b1a2e" stroke-width="2.2">
+              <path d="M70 52v34M61 61l9-9 9 9"/>
+              <circle cx="70" cy="86" r="2" fill="#2b1a2e" stroke="none"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--aubergine" aria-label="Kaarigar in numbers">
+      <div class="wrap">
+        <div class="stats-grid">
+          <div class="stat reveal"><b>84</b><span>Women artisans</span></div>
+          <div class="stat reveal" style="--d:.06s"><b>06</b><span>Village groups</span></div>
+          <div class="stat reveal" style="--d:.12s"><b>03</b><span>Living crafts</span></div>
+          <div class="stat reveal" style="--d:.18s"><b>100%</b><span>Fair-pay charter</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured" aria-labelledby="featured-title">
+      <div class="wrap featured-grid">
+        <div class="featured-copy reveal">
+          <p class="kicker"><span class="no">01</span> Featured maker</p>
+          <h2 class="featured-quote" id="featured-title">“The first time my name was on the label, <em>I showed my daughter.</em>”</h2>
+          <p>Jamnaben has been at the loom for eleven years. She sets the warp, weaves the stole, signs the passport and decides what the next bolt will be. The label is not a marketing line. It is her name.</p>
+          <div class="meta-row">
+            <span>Jamnaben Jat</span><span>Bhujodi</span><span>Weaving · 11 years</span>
+          </div>
+          <div class="actions">
+            <a class="btn btn--ghost" href="makers.html">Read all twelve passports <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <button class="passport passport--feature reveal" type="button" aria-pressed="false" data-name="Jamnaben Jat" style="--d:.1s">
+          <span class="passport-inner">
+            <span class="passport-face passport-front">
+              <span class="pp-top"><span class="pp-no">Passport KG-001</span><span class="tag tag--weaving">Weaving</span></span>
+              <span class="mono-block"><span aria-hidden="true">JJ</span></span>
+              <span class="pp-name">Jamnaben Jat</span>
+              <span class="pp-meta">Bhujodi · 11 years at the loom</span>
+              <span class="pp-foot"><span>Turn the passport</span><span class="pp-arrow" aria-hidden="true">↻</span></span>
+            </span>
+            <span class="passport-face passport-back" aria-hidden="true">
+              <span class="pp-top"><span class="pp-no">KG-001 / reverse</span><span>Weaving</span></span>
+              <span class="pp-quote">“My mother taught me the warp. I taught my daughter the shuttle. The middle is mine.”</span>
+              <span class="pp-facts">
+                <span><b>Favourite motif</b> · plain ground, coloured border</span><span><b>Pieces</b> · 28 this year</span>
+                <span><b>A day</b> · loom by 7, tea at 11, two metres by dark</span>
+              </span>
+              <span class="pp-foot"><span>Back to passport</span><span class="pp-arrow" aria-hidden="true">↺</span></span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="crafts-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <p class="kicker"><span class="no">02</span> Three crafts</p>
+            <h2 id="crafts-title">One collective.<br><em>Three ways with a needle.</em></h2>
+          </div>
+          <p class="side">Each craft has its own weather, tools and pace. No craft is faster than it is. <a href="crafts.html">Read the techniques →</a></p>
+        </div>
+
+        <div class="craft-grid">
+          <a class="craft-card reveal" href="crafts.html#embroidery">
+            <span class="craft-figure">
+              <img src="assets/plate-soof.svg" width="800" height="1000" alt="Mirrored soof embroidery with mirror-work circles in chartreuse and bone." loading="lazy" decoding="async">
+              <span class="craft-no">Craft 01</span>
+              <span class="craft-time">40–120 hrs</span>
+            </span>
+            <span class="craft-body">
+              <h3>Kutchi embroidery</h3>
+              <p>Soof, sindhi tack, rabari. Counted stitch by stitch, mirrors set by eye, patterns carried in memory.</p>
+              <span class="craft-link"><span>Read the technique</span><span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+
+          <a class="craft-card reveal" href="crafts.html#ajrakh" style="--d:.08s">
+            <span class="craft-figure">
+              <img src="assets/plate-ajrakh.svg" width="800" height="1000" alt="Ajrakh block-print grid of concentric medallions in terracotta, aubergine and verdigris on bone." loading="lazy" decoding="async">
+              <span class="craft-no">Craft 02</span>
+              <span class="craft-time">3 weeks / bolt</span>
+            </span>
+            <span class="craft-body">
+              <h3>Ajrakh block print</h3>
+              <p>Sixteen stages of washing, resist and dye. The indigo decides the day; the printer decides the pattern.</p>
+              <span class="craft-link"><span>Read the technique</span><span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+
+          <a class="craft-card reveal" href="crafts.html#weaving" style="--d:.16s">
+            <span class="craft-figure">
+              <img src="assets/plate-loom.svg" width="800" height="1000" alt="Handloom cloth study with irregular aubergine, terracotta and chartreuse warp stripes and a knotted fringe." loading="lazy" decoding="async">
+              <span class="craft-no">Craft 03</span>
+              <span class="craft-time">3.5 hrs / metre</span>
+            </span>
+            <span class="craft-body">
+              <h3>Handloom weaving</h3>
+              <p>A warp of twelve hundred threads, set by hand. Three and a half hours a metre, and the loom sets the rhythm.</p>
+              <span class="craft-link"><span>Read the technique</span><span aria-hidden="true">→</span></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band band--aubergine fair" aria-labelledby="fair-title">
+      <div class="wrap">
+        <div class="fair-grid">
+          <div class="reveal">
+            <p class="kicker kicker--light"><span class="no">03</span> The price</p>
+            <h2 id="fair-title">Every rupee<br><em>has a name.</em></h2>
+            <p class="lede">No “artisan-made” mystery. Each piece carries a published breakdown: cloth, dye, the maker's logged hours, finishing, the collective fund, shipping.</p>
+            <div class="actions">
+              <a class="btn btn--chartreuse" href="fairpay.html">See how pricing works <span class="arrow" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <div class="reveal" style="--d:.12s">
+            <div class="principles">
+              <div class="principle">
+                <span class="num">01</span>
+                <h3>The maker sets the rate</h3>
+                <p>Her hourly time rate is agreed at the start of the year, reviewed each quarter.</p>
+              </div>
+              <div class="principle">
+                <span class="num">02</span>
+                <h3>No middlemen</h3>
+                <p>We buy direct. The person who made the piece is the person who is paid.</p>
+              </div>
+              <div class="principle">
+                <span class="num">03</span>
+                <h3>12.5% to the fund</h3>
+                <p>Every sale feeds tools, childcare, healthcare and the emergency loan pot.</p>
+              </div>
+            </div>
+
+            <div class="mini-cost">
+              <div class="mini-cost-head"><span>A ₹2,400 Ajrakh stole</span><b>Where it goes</b></div>
+              <div class="mini-cost-bar" role="img" aria-label="Cost split: cloth 320 rupees, natural dyes 260, maker time 1,180, finishing 140, collective fund 300, shipping 200.">
+                <i style="--w:13.33%;--c:var(--verdigris)"></i>
+                <i style="--w:10.83%;--c:var(--terracotta)"></i>
+                <i style="--w:49.17%;--c:var(--chartreuse)"></i>
+                <i style="--w:5.83%;--c:var(--plum)"></i>
+                <i style="--w:12.5%;--c:#8c6d2f"></i>
+                <i style="--w:8.33%;--c:#6f6259"></i>
+              </div>
+              <p class="mini-cost-note">Maker time is 49% of the price. That is the point.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="studio-title">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <p class="kicker"><span class="no">04</span> New from the studio</p>
+            <h2 id="studio-title">Small runs,<br><em>signed pieces.</em></h2>
+          </div>
+          <p class="side">Everything is made in batches of eight to twenty. When a batch is gone, the maker decides whether to begin again.</p>
+        </div>
+
+        <div class="product-grid">
+          <a class="product reveal" href="makers.html#maker-2">
+            <span class="swatch swatch--1" aria-hidden="true"></span>
+            <h3>Mirror-work cushion</h3>
+            <span class="product-meta">Soof embroidery · Salmaben Hingorja<br>Dhaneti · 68 hours</span>
+            <span class="product-price"><span>KG-014</span><b>₹2,200–2,800</b></span>
+          </a>
+          <a class="product reveal" href="makers.html#maker-3" style="--d:.08s">
+            <span class="swatch swatch--2" aria-hidden="true"></span>
+            <h3>Ajrakh stole</h3>
+            <span class="product-meta">Block print · Raziyaben Khatri<br>Ajrakhpur · natural dyes</span>
+            <span class="product-price"><span>KG-021</span><b>₹2,400</b></span>
+          </a>
+          <a class="product reveal" href="makers.html#maker-1" style="--d:.16s">
+            <span class="swatch swatch--3" aria-hidden="true"></span>
+            <h3>Bhujodi wool stole</h3>
+            <span class="product-meta">Handloom · Jamnaben Jat<br>Bhujodi · 26 hours</span>
+            <span class="product-price"><span>KG-008</span><b>₹3,200</b></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Voices from the collective and its customers">
+      <div class="marquee-track">
+        <div class="marquee-item"><q>“The first time my name was on the label.”</q><span>Jamnaben · weaver, 11 years</span></div>
+        <div class="marquee-item"><q>“I learned soof from my mother. Now I teach six girls.”</q><span>Salmaben · embroiderer</span></div>
+        <div class="marquee-item"><q>“I stopped asking what it costs and started asking who made it.”</q><span>A customer, Ahmedabad</span></div>
+        <div class="marquee-item" aria-hidden="true"><q>“The first time my name was on the label.”</q><span>Jamnaben · weaver, 11 years</span></div>
+        <div class="marquee-item" aria-hidden="true"><q>“I learned soof from my mother. Now I teach six girls.”</q><span>Salmaben · embroiderer</span></div>
+        <div class="marquee-item" aria-hidden="true"><q>“I stopped asking what it costs and started asking who made it.”</q><span>A customer, Ahmedabad</span></div>
+      </div>
+    </div>
+
+    <div class="wrap" aria-hidden="true"><hr class="stitch-rule"></div>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <div class="wrap reveal">
+        <h2 id="closing-title">Know who<br><em>made it.</em></h2>
+        <p>Eighty-four names. Twelve passports on this site. The rest are waiting at the studio with tea.</p>
+        <a class="huge-link" href="makers.html">Meet the makers <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="fringe" aria-hidden="true"></div>
+    <div class="wrap footer-grid">
+      <div>
+        <a class="footer-brand" href="index.html">Kaarigar</a>
+        <p class="footer-sub">A women-led craft collective in Bhuj, Kutch. Makers first, products second.</p>
+      </div>
+      <div>
+        <h3>Studio</h3>
+        <address>Plot 14, Bhujodi Road<br>Bhuj 370020, Kutch<br>Gujarat, India<br><a href="mailto:studio@kaarigar.example">studio@kaarigar.example</a></address>
+      </div>
+      <div>
+        <h3>Pages</h3>
+        <nav aria-label="Footer">
+          <a href="collective.html">The Collective</a>
+          <a href="crafts.html">Crafts</a>
+          <a href="makers.html">Makers</a>
+          <a href="fairpay.html">Fair Pay</a>
+          <a href="impact.html">Impact</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div>
+        <h3>Demo note</h3>
+        <p>Kaarigar Collective is fictional. Names, prices, statistics and quotes are illustrative. Forms do not submit and no payments are processed.</p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <span>© <span data-year>2026</span> Kaarigar Collective — design demo</span>
+      <span>Made by hand. Owned by the maker.</span>
+    </div>
+  </footer>
+
+  <div class="scroll-needle" aria-hidden="true">
+    <span class="sn-track"><span class="sn-thread"></span><span class="sn-bead"></span></span>
+    <span class="sn-pct">0%</span>
+  </div>
+
+  <script src="main.js" defer></script>
 </body>
 </html>

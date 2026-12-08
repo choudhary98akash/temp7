@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-labelledby="t d">
+  <title id="t">Handloom weaving plate</title>
+  <desc id="d">A woven cloth study of irregular warp stripes in aubergine, terracotta, chartreuse and bone, with weft bands and a hand-knotted fringe.</desc>
+  <defs>
+    <pattern id="slub" width="46" height="64" patternUnits="userSpaceOnUse">
+      <path d="M4 14h20M22 46h14M2 30h9" stroke="#F1E8D6" stroke-opacity=".2" stroke-width="2"/>
+      <path d="M30 8h10M8 54h16" stroke="#2B1A2E" stroke-opacity=".18" stroke-width="2"/>
+    </pattern>
+    <pattern id="weft" width="8" height="74" patternUnits="userSpaceOnUse">
+      <rect width="8" height="26" fill="#F1E8D6" opacity=".1"/>
+      <path d="M0 30h8" stroke="#2B1A2E" stroke-opacity=".16" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="#F1E8D6"/>
+  <g>
+    <rect x="0" width="64" height="1000" fill="#2B1A2E"/>
+    <rect x="64" width="22" height="1000" fill="#BF4E2A"/>
+    <rect x="86" width="118" height="1000" fill="#D9E04D"/>
+    <rect x="204" width="28" height="1000" fill="#2B1A2E"/>
+    <rect x="232" width="96" height="1000" fill="#BF4E2A"/>
+    <rect x="328" width="52" height="1000" fill="#F1E8D6"/>
+    <rect x="380" width="120" height="1000" fill="#2B1A2E"/>
+    <rect x="500" width="24" height="1000" fill="#D9E04D"/>
+    <rect x="524" width="86" height="1000" fill="#BF4E2A"/>
+    <rect x="610" width="42" height="1000" fill="#F1E8D6"/>
+    <rect x="652" width="88" height="1000" fill="#2B1A2E"/>
+    <rect x="740" width="60" height="1000" fill="#D9E04D"/>
+  </g>
+
+  <rect width="800" height="1000" fill="url(#weft)"/>
+  <rect width="800" height="1000" fill="url(#slub)"/>
+
+  <g stroke="#2B1A2E" stroke-opacity=".26" stroke-width="1">
+    <path d="M0 152h800M0 300h800M0 448h800M0 596h800M0 744h800M0 892h800"/>
+  </g>
+  <g stroke="#F1E8D6" stroke-opacity=".22" stroke-width="1">
+    <path d="M0 158h800M0 306h800M0 454h800M0 602h800M0 750h800M0 898h800"/>
+  </g>
+
+  <rect width="800" height="64" fill="#2B1A2E"/>
+  <path d="M0 46h800" stroke="#D9E04D" stroke-width="2" stroke-dasharray="7 9"/>
+  <path d="M0 18h800" stroke="#F1E8D6" stroke-opacity=".3" stroke-width="1"/>
+
+  <rect y="948" width="800" height="52" fill="#F1E8D6"/>
+  <path d="M0 948h800" stroke="#2B1A2E" stroke-width="3" stroke-dasharray="8 6"/>
+
+  <g stroke-width="6" stroke-linecap="round">
+    <path d="M40 960v30" stroke="#2B1A2E"/>
+    <path d="M75 960v34" stroke="#BF4E2A"/>
+    <path d="M118 960v42" stroke="#D9E04D"/>
+    <path d="M150 960v26" stroke="#D9E04D"/>
+    <path d="M188 960v38" stroke="#D9E04D"/>
+    <path d="M218 960v30" stroke="#2B1A2E"/>
+    <path d="M262 960v42" stroke="#BF4E2A"/>
+    <path d="M300 960v28" stroke="#BF4E2A"/>
+    <path d="M344 960v36" stroke="#2B1A2E"/>
+    <path d="M394 960v30" stroke="#2B1A2E"/>
+    <path d="M440 960v44" stroke="#2B1A2E"/>
+    <path d="M480 960v32" stroke="#2B1A2E"/>
+    <path d="M512 960v38" stroke="#D9E04D"/>
+    <path d="M548 960v26" stroke="#BF4E2A"/>
+    <path d="M596 960v42" stroke="#BF4E2A"/>
+    <path d="M628 960v30" stroke="#2B1A2E"/>
+    <path d="M672 960v38" stroke="#2B1A2E"/>
+    <path d="M712 960v28" stroke="#2B1A2E"/>
+    <path d="M758 960v40" stroke="#D9E04D"/>
+  </g>
+
+  <g fill="#F1E8D6" opacity=".5">
+    <circle cx="145" cy="106" r="3"/>
+    <circle cx="420" cy="106" r="3"/>
+    <circle cx="690" cy="106" r="3"/>
+  </g>
+</svg>
